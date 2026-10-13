@@ -1,5 +1,7 @@
 # AI-Assisted Development Foundations — Workshop practice app (DevConf 22)
 
+**Repository:** [push-based/ws-template-ai-dev-foundations](https://github.com/push-based/ws-template-ai-dev-foundations)
+
 A small but realistic **conference/event manager** used to practice building features with
 an AI agent on a real codebase. `main` is the **starting state**: an Angular 22 app that mixes
 legacy and modern patterns on purpose, with **no** AI configuration. Over 4 modules you give
