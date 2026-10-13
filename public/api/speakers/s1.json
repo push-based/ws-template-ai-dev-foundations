@@ -1,0 +1,12 @@
+{
+  "id": "s1",
+  "name": "Ada Kowalski",
+  "company": "Reactive Labs",
+  "avatarUrl": "https://i.pravatar.cc/160?img=47",
+  "bio": "Core-team-adjacent engineer focused on the reactive graph and change detection.",
+  "sessionIds": [
+    "t1",
+    "t2",
+    "t12"
+  ]
+}

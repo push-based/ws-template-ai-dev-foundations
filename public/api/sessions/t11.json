@@ -1,0 +1,17 @@
+{
+  "id": "t11",
+  "title": "Migrating Off BehaviorSubject",
+  "abstract": "Migrating Off BehaviorSubject. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "core",
+  "room": "Curie Auditorium",
+  "startTime": "2026-09-24T13:00:00+02:00",
+  "durationMin": 45,
+  "level": "intermediate",
+  "speakerId": "s2",
+  "tags": [
+    "signals",
+    "rxjs",
+    "migration"
+  ],
+  "status": "confirmed"
+}

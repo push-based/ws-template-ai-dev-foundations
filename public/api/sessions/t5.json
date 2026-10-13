@@ -1,0 +1,16 @@
+{
+  "id": "t5",
+  "title": "Signal Forms From Scratch",
+  "abstract": "Signal Forms From Scratch. A practical, example-driven session covering the forms concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "forms",
+  "room": "Chopin Hall",
+  "startTime": "2026-09-24T13:00:00+02:00",
+  "durationMin": 45,
+  "level": "intermediate",
+  "speakerId": "s3",
+  "tags": [
+    "forms",
+    "signals"
+  ],
+  "status": "confirmed"
+}

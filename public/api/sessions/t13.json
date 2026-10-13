@@ -1,0 +1,16 @@
+{
+  "id": "t13",
+  "title": "Agents That Read Your Workspace",
+  "abstract": "Agents That Read Your Workspace. A practical, example-driven session covering the ai concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "ai",
+  "room": "Curie Auditorium",
+  "startTime": "2026-09-24T14:30:00+02:00",
+  "durationMin": 45,
+  "level": "intermediate",
+  "speakerId": "s5",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "status": "draft"
+}

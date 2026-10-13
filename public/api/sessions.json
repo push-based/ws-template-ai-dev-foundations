@@ -1,0 +1,228 @@
+[
+  {
+    "id": "t1",
+    "title": "The Reactive Graph, Explained",
+    "abstract": "The Reactive Graph, Explained. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "core",
+    "room": "Chopin Hall",
+    "startTime": "2026-09-24T09:00:00+02:00",
+    "durationMin": 30,
+    "level": "advanced",
+    "speakerId": "s1",
+    "tags": [
+      "signals",
+      "change-detection"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t2",
+    "title": "linkedSignal and Friends",
+    "abstract": "linkedSignal and Friends. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "core",
+    "room": "Copernicus Room",
+    "startTime": "2026-09-24T10:00:00+02:00",
+    "durationMin": 45,
+    "level": "intermediate",
+    "speakerId": "s1",
+    "tags": [
+      "signals",
+      "state"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t3",
+    "title": "Making resource() Actually Fast",
+    "abstract": "Making resource() Actually Fast. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "performance",
+    "room": "Curie Auditorium",
+    "startTime": "2026-09-24T11:00:00+02:00",
+    "durationMin": 60,
+    "level": "advanced",
+    "speakerId": "s2",
+    "tags": [
+      "resource",
+      "caching",
+      "http"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t4",
+    "title": "Preloading Before the User Notices",
+    "abstract": "Preloading Before the User Notices. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "performance",
+    "room": "Wroblewski Stage",
+    "startTime": "2026-09-24T12:00:00+02:00",
+    "durationMin": 30,
+    "level": "intermediate",
+    "speakerId": "s4",
+    "tags": [
+      "router",
+      "defer"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t5",
+    "title": "Signal Forms From Scratch",
+    "abstract": "Signal Forms From Scratch. A practical, example-driven session covering the forms concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "forms",
+    "room": "Chopin Hall",
+    "startTime": "2026-09-24T13:00:00+02:00",
+    "durationMin": 45,
+    "level": "intermediate",
+    "speakerId": "s3",
+    "tags": [
+      "forms",
+      "signals"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t6",
+    "title": "CVA Interop Without a Rewrite",
+    "abstract": "CVA Interop Without a Rewrite. A practical, example-driven session covering the forms concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "forms",
+    "room": "Copernicus Room",
+    "startTime": "2026-09-24T14:00:00+02:00",
+    "durationMin": 60,
+    "level": "advanced",
+    "speakerId": "s3",
+    "tags": [
+      "forms",
+      "migration"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t7",
+    "title": "Testing Signals and Resources",
+    "abstract": "Testing Signals and Resources. A practical, example-driven session covering the testing concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "testing",
+    "room": "Curie Auditorium",
+    "startTime": "2026-09-24T09:00:00+02:00",
+    "durationMin": 30,
+    "level": "intermediate",
+    "speakerId": "s4",
+    "tags": [
+      "testing",
+      "signals"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t8",
+    "title": "Zoneless in Production",
+    "abstract": "Zoneless in Production. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "performance",
+    "room": "Wroblewski Stage",
+    "startTime": "2026-09-24T10:00:00+02:00",
+    "durationMin": 45,
+    "level": "advanced",
+    "speakerId": "s4",
+    "tags": [
+      "zoneless",
+      "change-detection"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t9",
+    "title": "WebMCP: Your App as a Tool",
+    "abstract": "WebMCP: Your App as a Tool. A practical, example-driven session covering the ai concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "ai",
+    "room": "Chopin Hall",
+    "startTime": "2026-09-24T11:00:00+02:00",
+    "durationMin": 60,
+    "level": "advanced",
+    "speakerId": "s5",
+    "tags": [
+      "ai",
+      "webmcp"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t10",
+    "title": "Debugging With the Signal Graph",
+    "abstract": "Debugging With the Signal Graph. A practical, example-driven session covering the ai concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "ai",
+    "room": "Copernicus Room",
+    "startTime": "2026-09-24T12:00:00+02:00",
+    "durationMin": 30,
+    "level": "beginner",
+    "speakerId": "s5",
+    "tags": [
+      "ai",
+      "devtools"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t11",
+    "title": "Migrating Off BehaviorSubject",
+    "abstract": "Migrating Off BehaviorSubject. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "core",
+    "room": "Curie Auditorium",
+    "startTime": "2026-09-24T13:00:00+02:00",
+    "durationMin": 45,
+    "level": "intermediate",
+    "speakerId": "s2",
+    "tags": [
+      "signals",
+      "rxjs",
+      "migration"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t12",
+    "title": "Derived State First",
+    "abstract": "Derived State First. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "core",
+    "room": "Wroblewski Stage",
+    "startTime": "2026-09-24T14:00:00+02:00",
+    "durationMin": 60,
+    "level": "advanced",
+    "speakerId": "s1",
+    "tags": [
+      "signals",
+      "architecture"
+    ],
+    "status": "confirmed"
+  },
+  {
+    "id": "t13",
+    "title": "Agents That Read Your Workspace",
+    "abstract": "Agents That Read Your Workspace. A practical, example-driven session covering the ai concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "ai",
+    "room": "Curie Auditorium",
+    "startTime": "2026-09-24T14:30:00+02:00",
+    "durationMin": 45,
+    "level": "intermediate",
+    "speakerId": "s5",
+    "tags": [
+      "ai",
+      "devtools"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "t14",
+    "title": "Async Validators Without the Flicker",
+    "abstract": "Async Validators Without the Flicker. A practical, example-driven session covering the forms concerns of modern Angular, with live profiling and code you can take home.",
+    "track": "forms",
+    "room": "Copernicus Room",
+    "startTime": "2026-09-24T09:00:00+02:00",
+    "durationMin": 30,
+    "level": "beginner",
+    "speakerId": "s3",
+    "tags": [
+      "forms",
+      "signals"
+    ],
+    "status": "draft"
+  }
+]

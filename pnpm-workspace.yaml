@@ -1,0 +1,18 @@
+# pnpm 11 reads project settings from here (not package.json / .npmrc).
+# nodeLinker: hoisted collapses @angular/core to a SINGLE instance — Signal Forms'
+# writable-signal identity requires it on the exercise-6+ branches, and it is
+# harmless on the earlier ones.
+nodeLinker: hoisted
+verifyDepsBeforeRun: false
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - lmdb
+  - msgpackr-extract
+  - nx
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  lmdb: true
+  msgpackr-extract: true
+  nx: true

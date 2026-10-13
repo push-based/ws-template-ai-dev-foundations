@@ -1,0 +1,16 @@
+{
+  "id": "t10",
+  "title": "Debugging With the Signal Graph",
+  "abstract": "Debugging With the Signal Graph. A practical, example-driven session covering the ai concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "ai",
+  "room": "Copernicus Room",
+  "startTime": "2026-09-24T12:00:00+02:00",
+  "durationMin": 30,
+  "level": "beginner",
+  "speakerId": "s5",
+  "tags": [
+    "ai",
+    "devtools"
+  ],
+  "status": "confirmed"
+}

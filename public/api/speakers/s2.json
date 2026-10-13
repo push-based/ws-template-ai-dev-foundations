@@ -1,0 +1,11 @@
+{
+  "id": "s2",
+  "name": "Bartek Nowak",
+  "company": "SignalWorks",
+  "avatarUrl": "https://i.pravatar.cc/160?img=12",
+  "bio": "Builds data layers for large Angular apps. Obsessed with the network panel.",
+  "sessionIds": [
+    "t3",
+    "t11"
+  ]
+}

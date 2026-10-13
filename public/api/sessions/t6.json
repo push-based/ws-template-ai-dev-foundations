@@ -1,0 +1,16 @@
+{
+  "id": "t6",
+  "title": "CVA Interop Without a Rewrite",
+  "abstract": "CVA Interop Without a Rewrite. A practical, example-driven session covering the forms concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "forms",
+  "room": "Copernicus Room",
+  "startTime": "2026-09-24T14:00:00+02:00",
+  "durationMin": 60,
+  "level": "advanced",
+  "speakerId": "s3",
+  "tags": [
+    "forms",
+    "migration"
+  ],
+  "status": "confirmed"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "t1",
+  "title": "The Reactive Graph, Explained",
+  "abstract": "The Reactive Graph, Explained. A practical, example-driven session covering the core concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "core",
+  "room": "Chopin Hall",
+  "startTime": "2026-09-24T09:00:00+02:00",
+  "durationMin": 30,
+  "level": "advanced",
+  "speakerId": "s1",
+  "tags": [
+    "signals",
+    "change-detection"
+  ],
+  "status": "confirmed"
+}

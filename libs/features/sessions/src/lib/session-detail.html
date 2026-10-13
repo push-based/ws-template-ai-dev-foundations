@@ -1,0 +1,52 @@
+@if (vm$ | async; as vm) {
+  @switch (vm.status) {
+    @case ('loading') {
+      <p dsAlert>Loading session…</p>
+    }
+    @case ('error') {
+      <div dsAlert tone="error">
+        Could not load this session.
+        <a routerLink="/sessions" class="ml-2 underline">Back to sessions</a>
+      </div>
+    }
+    @case ('ready') {
+      <article class="space-y-8">
+        <a routerLink="/sessions" class="text-sm text-slate-500 hover:underline">← All sessions</a>
+
+        <header class="space-y-2">
+          <div class="flex items-center gap-2 text-xs">
+            <span dsBadge>{{ vm.session.track }}</span>
+            <span dsBadge variant="label">{{ vm.session.level }}</span>
+            <span class="text-slate-400">· {{ vm.session.room }} · {{ vm.session.durationMin }} min</span>
+          </div>
+          <h1 class="text-2xl font-semibold tracking-tight">{{ vm.session.title }}</h1>
+          <p class="max-w-2xl text-slate-600">{{ vm.session.abstract }}</p>
+        </header>
+
+        <section dsCard class="flex items-center gap-4">
+          <img [src]="vm.speaker.avatarUrl" [alt]="vm.speaker.name" dsAvatar size="lg" />
+          <div>
+            <h2 class="font-medium">{{ vm.speaker.name }}</h2>
+            <p class="text-sm text-slate-500">{{ vm.speaker.company }}</p>
+            <p class="mt-1 max-w-xl text-sm text-slate-600">{{ vm.speaker.bio }}</p>
+          </div>
+        </section>
+
+        @if (vm.related.length > 0) {
+          <section class="space-y-2">
+            <h2 class="text-sm font-medium text-slate-700">More from {{ vm.speaker.name }}</h2>
+            <ul class="grid gap-2 sm:grid-cols-2">
+              @for (r of vm.related; track r.id) {
+                <li>
+                  <a [routerLink]="['/sessions', r.id]" dsCard interactive padding="sm" class="text-sm">
+                    {{ r.title }}
+                  </a>
+                </li>
+              }
+            </ul>
+          </section>
+        }
+      </article>
+    }
+  }
+}

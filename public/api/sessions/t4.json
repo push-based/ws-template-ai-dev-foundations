@@ -1,0 +1,16 @@
+{
+  "id": "t4",
+  "title": "Preloading Before the User Notices",
+  "abstract": "Preloading Before the User Notices. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "performance",
+  "room": "Wroblewski Stage",
+  "startTime": "2026-09-24T12:00:00+02:00",
+  "durationMin": 30,
+  "level": "intermediate",
+  "speakerId": "s4",
+  "tags": [
+    "router",
+    "defer"
+  ],
+  "status": "confirmed"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "t3",
+  "title": "Making resource() Actually Fast",
+  "abstract": "Making resource() Actually Fast. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "performance",
+  "room": "Curie Auditorium",
+  "startTime": "2026-09-24T11:00:00+02:00",
+  "durationMin": 60,
+  "level": "advanced",
+  "speakerId": "s2",
+  "tags": [
+    "resource",
+    "caching",
+    "http"
+  ],
+  "status": "confirmed"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "t8",
+  "title": "Zoneless in Production",
+  "abstract": "Zoneless in Production. A practical, example-driven session covering the performance concerns of modern Angular, with live profiling and code you can take home.",
+  "track": "performance",
+  "room": "Wroblewski Stage",
+  "startTime": "2026-09-24T10:00:00+02:00",
+  "durationMin": 45,
+  "level": "advanced",
+  "speakerId": "s4",
+  "tags": [
+    "zoneless",
+    "change-detection"
+  ],
+  "status": "confirmed"
+}

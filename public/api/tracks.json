@@ -1,0 +1,22 @@
+[
+  {
+    "id": "core",
+    "name": "Core & Signals"
+  },
+  {
+    "id": "performance",
+    "name": "Performance"
+  },
+  {
+    "id": "forms",
+    "name": "Forms"
+  },
+  {
+    "id": "testing",
+    "name": "Testing"
+  },
+  {
+    "id": "ai",
+    "name": "AI & Tooling"
+  }
+]

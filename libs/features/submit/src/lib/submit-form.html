@@ -1,0 +1,139 @@
+<section class="mx-auto max-w-2xl space-y-6">
+  <ds-page-header heading="Submit a talk" subtitle="Propose a talk in three short steps." />
+
+  @if (submitted(); as result) {
+    <div dsAlert tone="success">
+      <h2 class="font-medium text-green-800">Thanks — your proposal was received.</h2>
+      <p class="mt-1">Reference: {{ result.id }}</p>
+    </div>
+  } @else {
+    <!-- Step indicator -->
+    <ol class="flex items-center gap-2 text-sm" aria-label="Progress">
+      @for (label of ['Talk', 'Details', 'Logistics']; track label; let i = $index) {
+        <li
+          class="flex items-center gap-2 rounded-full px-3 py-1"
+          [class.bg-slate-900]="i === step()"
+          [class.text-white]="i === step()"
+          [class.bg-slate-100]="i !== step()"
+          [class.text-slate-500]="i !== step()"
+        >
+          <span>{{ i + 1 }}. {{ label }}</span>
+        </li>
+      }
+    </ol>
+
+    <!-- status() read here so zoneless CD tracks form status/async-validator changes -->
+    <p dsHint>Form status: {{ status() }}</p>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" dsCard padding="lg" class="space-y-5">
+      <!-- STEP 0 -->
+      @if (step() === 0) {
+        <div class="space-y-4">
+          <label class="block">
+            <span class="text-sm font-medium">Title</span>
+            <input formControlName="title" dsInput class="mt-1 w-full" />
+            @if (control('title')?.pending) {
+              <span dsHint>Checking availability…</span>
+            } @else if (control('title')?.touched && control('title')?.hasError('required')) {
+              <span dsHint tone="error">Title is required.</span>
+            } @else if (control('title')?.touched && control('title')?.hasError('minlength')) {
+              <span dsHint tone="error">At least 6 characters.</span>
+            } @else if (control('title')?.hasError('taken')) {
+              <span dsHint tone="error">That title is already taken.</span>
+            }
+          </label>
+
+          <label class="block">
+            <span class="text-sm font-medium">Abstract</span>
+            <textarea formControlName="abstract" rows="4" dsInput class="mt-1 w-full"></textarea>
+            @if (control('abstract')?.touched && control('abstract')?.invalid) {
+              <span dsHint tone="error">Please write at least 30 characters.</span>
+            }
+          </label>
+        </div>
+      }
+
+      <!-- STEP 1 -->
+      @if (step() === 1) {
+        <div class="space-y-4">
+          <label class="block">
+            <span class="text-sm font-medium">Track</span>
+            <select formControlName="track" dsInput class="mt-1 w-full">
+              <option value="">Choose a track…</option>
+              <option value="core">Core &amp; Signals</option>
+              <option value="performance">Performance</option>
+              <option value="forms">Forms</option>
+              <option value="testing">Testing</option>
+              <option value="ai">AI &amp; Tooling</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="text-sm font-medium">Level</span>
+            <select formControlName="level" dsInput class="mt-1 w-full">
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="text-sm font-medium">Duration (minutes)</span>
+            <input type="number" formControlName="durationMin" dsInput class="mt-1 w-40" />
+            @if (control('durationMin')?.touched && control('durationMin')?.invalid) {
+              <span dsHint tone="error">Enter at least 15 minutes.</span>
+            }
+          </label>
+        </div>
+      }
+
+      <!-- STEP 2 -->
+      @if (step() === 2) {
+        <div class="space-y-4">
+          <div class="block">
+            <span class="text-sm font-medium">Preferred date</span>
+            <div class="mt-1">
+              <app-date-picker formControlName="preferredDate" />
+            </div>
+            @if (control('preferredDate')?.touched && control('preferredDate')?.invalid) {
+              <span dsHint tone="error">Pick a date.</span>
+            }
+          </div>
+
+          <div formArrayName="coSpeakers" class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-medium">Co-speakers</span>
+              <button type="button" (click)="addCoSpeaker()" dsButton variant="secondary" compact>+ Add</button>
+            </div>
+            @for (group of coSpeakers.controls; track group; let i = $index) {
+              <div [formGroupName]="i" class="flex items-center gap-2">
+                <input formControlName="name" placeholder="Name" dsInput compact class="w-40" />
+                <input formControlName="email" placeholder="Email" dsInput compact class="w-56" />
+                <button type="button" (click)="removeCoSpeaker(i)" dsButton variant="danger" compact>Remove</button>
+              </div>
+            }
+          </div>
+
+          <label class="flex items-center gap-2 text-sm">
+            <input type="checkbox" formControlName="agreeCoC" />
+            <span>I agree to the Code of Conduct.</span>
+          </label>
+        </div>
+      }
+
+      <!-- Navigation -->
+      <div class="flex items-center justify-between pt-2">
+        <button type="button" (click)="prev()" [disabled]="step() === 0" dsButton variant="secondary">
+          Back
+        </button>
+        @if (step() < totalSteps - 1) {
+          <button type="button" (click)="next()" dsButton>Next</button>
+        } @else {
+          <button type="submit" [disabled]="form.invalid" dsButton variant="brand">
+            Submit proposal
+          </button>
+        }
+      </div>
+    </form>
+  }
+</section>

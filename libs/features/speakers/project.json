@@ -1,0 +1,8 @@
+{
+  "name": "feature-speakers",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/features/speakers/src",
+  "prefix": "app",
+  "tags": ["type:feature"]
+}

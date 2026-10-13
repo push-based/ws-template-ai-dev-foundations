@@ -1,0 +1,56 @@
+[
+  {
+    "id": "s1",
+    "name": "Ada Kowalski",
+    "company": "Reactive Labs",
+    "avatarUrl": "https://i.pravatar.cc/160?img=47",
+    "sessionIds": [
+      "t1",
+      "t2",
+      "t12"
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "Bartek Nowak",
+    "company": "SignalWorks",
+    "avatarUrl": "https://i.pravatar.cc/160?img=12",
+    "sessionIds": [
+      "t3",
+      "t11"
+    ]
+  },
+  {
+    "id": "s3",
+    "name": "Chen Wei",
+    "company": "Formation",
+    "avatarUrl": "https://i.pravatar.cc/160?img=32",
+    "sessionIds": [
+      "t5",
+      "t6",
+      "t14"
+    ]
+  },
+  {
+    "id": "s4",
+    "name": "Dana Portis",
+    "company": "ZoneZero",
+    "avatarUrl": "https://i.pravatar.cc/160?img=5",
+    "sessionIds": [
+      "t4",
+      "t7",
+      "t8"
+    ]
+  },
+  {
+    "id": "s5",
+    "name": "Ewa Lis",
+    "company": "Toolsmith",
+    "avatarUrl": "https://i.pravatar.cc/160?img=20",
+    "sessionIds": [
+      "t9",
+      "t10",
+      "t13"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+<section class="space-y-5">
+  <ds-page-header heading="Sessions" subtitle="Filtered client-side over a BehaviorSubject cache.">
+    <div class="flex flex-wrap items-center gap-2">
+      <input
+        type="search"
+        placeholder="Search title or tag…"
+        (input)="onSearch($event)"
+        dsInput
+        compact
+        aria-label="Search sessions"
+      />
+      <select (change)="onTrack($event)" dsInput compact aria-label="Filter by track">
+        <option value="">All tracks</option>
+        @if (tracks$ | async; as tracks) {
+          @for (t of tracks; track t.id) {
+            <option [value]="t.id">{{ t.name }}</option>
+          }
+        }
+      </select>
+      <select (change)="onLevel($event)" dsInput compact aria-label="Filter by level">
+        <option value="">All levels</option>
+        @for (lvl of levels; track lvl) {
+          <option [value]="lvl">{{ lvl }}</option>
+        }
+      </select>
+    </div>
+  </ds-page-header>
+
+  @if (sessions.loading$ | async) {
+    <p dsAlert>Loading sessions…</p>
+  } @else if (sessions.error$ | async; as error) {
+    <div dsAlert tone="error">
+      {{ error }}
+      <button (click)="sessions.load()" dsButton variant="brand" compact class="ml-2">Retry</button>
+    </div>
+  } @else if (sessions.filteredSessions$ | async; as list) {
+    @if (list.length === 0) {
+      <p dsAlert>No sessions match your filters.</p>
+    } @else {
+      <ul class="grid gap-3 sm:grid-cols-2">
+        @for (s of list; track s.id) {
+          <li>
+            <a [routerLink]="['/sessions', s.id]" dsCard interactive class="h-full">
+              <div class="flex items-center justify-between gap-2">
+                <span dsBadge>{{ s.track }}</span>
+                <span dsBadge variant="label">{{ s.level }}</span>
+              </div>
+              <h2 class="mt-2 font-medium leading-snug">{{ s.title }}</h2>
+              <p class="mt-1 line-clamp-2 text-sm text-slate-500">{{ s.abstract }}</p>
+              <div class="mt-3 flex flex-wrap gap-1">
+                @for (tag of s.tags; track tag) {
+                  <span dsBadge variant="tag">#{{ tag }}</span>
+                }
+              </div>
+            </a>
+          </li>
+        }
+      </ul>
+    }
+  }
+</section>
