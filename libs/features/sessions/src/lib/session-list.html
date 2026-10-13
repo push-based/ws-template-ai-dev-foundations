@@ -39,7 +39,17 @@
     } @else {
       <ul class="grid gap-3 sm:grid-cols-2">
         @for (s of list; track s.id) {
-          <li>
+          <li class="relative">
+            <button
+              dsStar
+              [pressed]="scheduler.isStarred(s.id)"
+              (click)="onStar($event, s.id)"
+              [attr.aria-pressed]="scheduler.isStarred(s.id)"
+              [attr.aria-label]="scheduler.isStarred(s.id) ? 'Remove from my schedule' : 'Add to my schedule'"
+              class="absolute right-2 top-2 z-10"
+            >
+              {{ scheduler.isStarred(s.id) ? '★' : '☆' }}
+            </button>
             <a [routerLink]="['/sessions', s.id]" dsCard interactive class="h-full">
               <div class="flex items-center justify-between gap-2">
                 <span dsBadge>{{ s.track }}</span>
@@ -52,6 +62,9 @@
                   <span dsBadge variant="tag">#{{ tag }}</span>
                 }
               </div>
+              @if (conflicts().get(s.id); as clash) {
+                <p class="mt-2 text-xs text-red-600">⚠ Clashes with "{{ clash[0].title }}".</p>
+              }
             </a>
           </li>
         }

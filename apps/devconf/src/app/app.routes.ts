@@ -23,6 +23,11 @@ export const routes: Routes = [
     title: 'Speakers',
   },
   {
+    path: 'my-schedule',
+    loadComponent: () => import('@devconf/feature-schedule').then((m) => m.MySchedule),
+    title: 'My schedule',
+  },
+  {
     path: 'submit',
     loadComponent: () => import('@devconf/feature-submit').then((m) => m.SubmitForm),
     title: 'Submit a talk',

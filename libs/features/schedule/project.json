@@ -1,0 +1,8 @@
+{
+  "name": "feature-schedule",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/features/schedule/src",
+  "prefix": "app",
+  "tags": ["type:feature"]
+}

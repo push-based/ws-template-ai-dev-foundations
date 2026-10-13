@@ -18,6 +18,7 @@
       "@devconf/design-system": ["./libs/design-system/src/index.ts"],
       "@devconf/shared": ["./libs/shared/src/index.ts"],
       "@devconf/feature-dashboard": ["./libs/features/dashboard/src/index.ts"],
+      "@devconf/feature-schedule": ["./libs/features/schedule/src/index.ts"],
       "@devconf/feature-sessions": ["./libs/features/sessions/src/index.ts"],
       "@devconf/feature-speakers": ["./libs/features/speakers/src/index.ts"],
       "@devconf/feature-submit": ["./libs/features/submit/src/index.ts"]

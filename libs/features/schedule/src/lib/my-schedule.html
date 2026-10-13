@@ -1,0 +1,49 @@
+<section class="space-y-5">
+  <ds-page-header heading="My schedule" subtitle="The sessions you've starred, in time order."></ds-page-header>
+
+  @if (sessions.loading$ | async) {
+    <p dsAlert>Loading your schedule…</p>
+  } @else if (sessions.error$ | async; as error) {
+    <div dsAlert tone="error">
+      {{ error }}
+      <button (click)="sessions.load()" dsButton variant="brand" compact class="ml-2">Retry</button>
+    </div>
+  } @else if (starred().length === 0) {
+    <p dsAlert>
+      You haven't starred any sessions yet.
+      <a routerLink="/sessions" class="underline">Browse sessions</a>
+      and tap the star to add one here.
+    </p>
+  } @else {
+    <ul class="grid gap-3 sm:grid-cols-2">
+      @for (s of starred(); track s.id) {
+        <li>
+          <div dsCard class="h-full">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span dsBadge>{{ s.track }}</span>
+                <span dsBadge variant="label">{{ s.level }}</span>
+              </div>
+              <button
+                dsStar
+                [pressed]="true"
+                (click)="onStar(s.id)"
+                aria-pressed="true"
+                aria-label="Remove from my schedule"
+              >
+                ★
+              </button>
+            </div>
+            <a [routerLink]="['/sessions', s.id]" class="mt-2 block font-medium leading-snug hover:underline">
+              {{ s.title }}
+            </a>
+            <p class="mt-1 text-sm text-slate-500">{{ s.room }} · {{ s.startTime.slice(11, 16) }} · {{ s.durationMin }} min</p>
+            @if (conflicts().get(s.id); as clash) {
+              <p class="mt-2 text-xs text-red-600">⚠ Clashes with "{{ clash[0].title }}".</p>
+            }
+          </div>
+        </li>
+      }
+    </ul>
+  }
+</section>

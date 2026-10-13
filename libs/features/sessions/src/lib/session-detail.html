@@ -19,7 +19,21 @@
             <span dsBadge variant="label">{{ vm.session.level }}</span>
             <span class="text-slate-400">· {{ vm.session.room }} · {{ vm.session.durationMin }} min</span>
           </div>
-          <h1 class="text-2xl font-semibold tracking-tight">{{ vm.session.title }}</h1>
+          <div class="flex items-center gap-2">
+            <h1 class="text-2xl font-semibold tracking-tight">{{ vm.session.title }}</h1>
+            <button
+              dsStar
+              [pressed]="scheduler.isStarred(vm.session.id)"
+              (click)="onStar(vm.session.id)"
+              [attr.aria-pressed]="scheduler.isStarred(vm.session.id)"
+              [attr.aria-label]="scheduler.isStarred(vm.session.id) ? 'Remove from my schedule' : 'Add to my schedule'"
+            >
+              {{ scheduler.isStarred(vm.session.id) ? '★' : '☆' }}
+            </button>
+          </div>
+          @if (conflicts().get(vm.session.id); as clash) {
+            <p class="text-xs text-red-600">⚠ Clashes with "{{ clash[0].title }}".</p>
+          }
           <p class="max-w-2xl text-slate-600">{{ vm.session.abstract }}</p>
         </header>
 

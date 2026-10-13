@@ -6,3 +6,4 @@ export { Card } from './lib/card';
 export { FormInput } from './lib/form-input';
 export { Hint } from './lib/hint';
 export { PageHeader } from './lib/page-header';
+export { Star } from './lib/star';

@@ -12,6 +12,7 @@ export class App {
     { path: '/', label: 'Home', exact: true },
     { path: '/sessions', label: 'Sessions', exact: false },
     { path: '/speakers', label: 'Speakers', exact: false },
+    { path: '/my-schedule', label: 'My schedule', exact: false },
     { path: '/submit', label: 'Submit a talk', exact: false },
   ];
 }
