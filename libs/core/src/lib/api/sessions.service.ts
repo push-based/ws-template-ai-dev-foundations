@@ -1,4 +1,4 @@
-import { Injectable, inject } from '@angular/core';
+import { Injectable, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { BehaviorSubject, Observable, combineLatest, of } from 'rxjs';
 import {
@@ -17,11 +17,11 @@ export class SessionsService {
 
   // --- server state, cached in a subject ---
   private readonly sessions$$ = new BehaviorSubject<Session[]>([]);
-  private readonly loading$$ = new BehaviorSubject<boolean>(false);
+  private readonly loading$$ = signal<boolean>(false);
   private readonly error$$ = new BehaviorSubject<string | null>(null);
 
   readonly sessions$ = this.sessions$$.asObservable();
-  readonly loading$ = this.loading$$.asObservable();
+  readonly loading = this.loading$$.asReadonly();
   readonly error$ = this.error$$.asObservable();
 
   // --- filter state ---
@@ -49,7 +49,7 @@ export class SessionsService {
   );
 
   load(): void {
-    this.loading$$.next(true);
+    this.loading$$.set(true);
     this.error$$.next(null);
     this.http
       .get<Session[]>('/api/sessions.json')
@@ -59,11 +59,11 @@ export class SessionsService {
         tap({
           next: (sessions) => {
             this.sessions$$.next(sessions);
-            this.loading$$.next(false);
+            this.loading$$.set(false);
           },
           error: () => {
             this.error$$.next('Failed to load sessions. Please retry.');
-            this.loading$$.next(false);
+            this.loading$$.set(false);
           },
         }),
         catchError(() => of([] as Session[])),

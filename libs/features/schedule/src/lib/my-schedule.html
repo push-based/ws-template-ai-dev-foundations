@@ -1,7 +1,7 @@
 <section class="space-y-5">
   <ds-page-header heading="My schedule" subtitle="The sessions you've starred, in time order."></ds-page-header>
 
-  @if (sessions.loading$ | async) {
+  @if (sessions.loading()) {
     <p dsAlert>Loading your schedule…</p>
   } @else if (sessions.error$ | async; as error) {
     <div dsAlert tone="error">

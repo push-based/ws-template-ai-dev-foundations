@@ -26,7 +26,7 @@
     </div>
   </ds-page-header>
 
-  @if (sessions.loading$ | async) {
+  @if (sessions.loading()) {
     <p dsAlert>Loading sessions…</p>
   } @else if (sessions.error$ | async; as error) {
     <div dsAlert tone="error">
