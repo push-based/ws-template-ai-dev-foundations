@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "deny": ["Edit(./pnpm-workspace.yaml)"]
+  }
+}
