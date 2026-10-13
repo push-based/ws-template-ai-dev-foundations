@@ -12,8 +12,9 @@ Vitest, pnpm, TypeScript 6) in an **Nx 23** workspace.
 
 ## Start here
 
-The step-by-step exercises live in `exercises/`. Do them in order, starting with
-00a Set up your agent. Each exercise starts from the state the previous one left. The exercises cover Claude Code, Codex, Gemini,
+The step-by-step exercises live in a separate repository,
+[ws-template-ai-dev-foundations-exercises](https://github.com/push-based/ws-template-ai-dev-foundations-exercises).
+Do them in order, starting with 00a Set up your agent. Each exercise starts from the state the previous one left. The exercises cover Claude Code, Codex, Gemini,
 GitHub Copilot, and Cursor.
 
 > **AI tooling:** the repo intentionally ships with **no** `AGENTS.md` and no MCP config.
