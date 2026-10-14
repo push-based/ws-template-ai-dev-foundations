@@ -59,8 +59,9 @@ it into the output.
 
 ## Git refs
 
-The repository ships with `main` only. The exercises create these refs, so you can compare
-runs and give the verifier a fixed starting point:
+The repository ships with `main` and 2 catch-up branches, and no tags. The exercises create
+these refs on your own branch, so you can compare runs and give the verifier a fixed
+starting point:
 
 | Ref | Created in | What it marks |
 |---|---|---|
@@ -68,8 +69,24 @@ runs and give the verifier a fixed starting point:
 | `no-plan` (branch) | 02b | The run **without a plan**, kept to compare with the plan-first build in 03b |
 | `spec-done` (tag) | 07a | The reviewed spec in `specs/`; the verifier checks every change after it |
 
-> **Behind on time?** The trainer has 2 catch-up branches: `m2-schedule` with the finished
-> personal schedule, and `m4-spec` with a reviewed spec.
+> **Behind on time?** Switch to a catch-up branch: `m2-schedule` holds the finished personal
+> schedule, and `m4-spec` holds Modules 1 to 3, the verifier, and a reviewed spec. The
+> branches carry no tags, so set them after you switch. `-f` replaces a tag you already
+> created.
+>
+> ```bash
+> git switch m2-schedule
+> git tag -f schedule-start HEAD~1
+> ```
+>
+> ```bash
+> git switch m4-spec
+> git tag -f schedule-start HEAD~5
+> git tag -f spec-done
+> ```
+>
+> The catch-up branches hold the Claude Code setup. On Gemini, bring your settings along:
+> `git checkout workshop/NAME -- .gemini/settings.json`.
 
 ## The app
 
