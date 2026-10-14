@@ -48,3 +48,16 @@ Thumbs.db
 # Nx
 .nx/cache
 .nx/workspace-data
+
+# AI agents: local, per-user state
+# Claude Code: personal settings and instructions, local sub-agent memory, session worktrees
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/agent-memory-local/
+.claude/worktrees/
+# Gemini: the project's API key
+.gemini/.env
+# Aider: chat history, input history, and caches
+.aider*
+# SpecStory extension: saved chat history
+.specstory/
